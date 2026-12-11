@@ -5,6 +5,100 @@ export function Projects() {
     <section id="projects" className="info-block">
       <h2 className="block-title">Projects</h2>
       <div className="projects-grid">
+        {/* --- Book Library --- */}
+        <div className="project-card">
+          <div className="project-content">
+            <div className="project-header">
+              <span className="project-category">Full-stack Application</span>
+              <h3>Book Library</h3>
+            </div>
+            <h4 className="project-description">
+              A library management application with a Spring Boot REST API secured
+              with JWT and a React + TypeScript frontend. Includes automated tests,
+              Docker containerization, a CI/CD pipeline and Kubernetes deployment.
+            </h4>
+            <div className="project-tech-stack">
+              <span>Spring Boot</span>
+              <span>Spring Security (JWT)</span>
+              <span>PostgreSQL</span>
+              <span>React + TypeScript</span>
+              <span>JUnit</span>
+              <span>Testcontainers</span>
+              <span>Docker</span>
+              <span>GitHub Actions</span>
+              <span>Kubernetes</span>
+            </div>
+            <div className="project-links">
+              <a
+                href="https://github.com/ivosokoloski/book-library"
+                target="_blank"
+                rel="noreferrer"
+                className="github-link"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="link-icon"
+                >
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                View Source
+              </a>
+            </div>
+          </div>
+          <div className="project-accent-line"></div>
+        </div>
+
+        {/* --- Cenoskop --- */}
+        <div className="project-card">
+          <div className="project-content">
+            <div className="project-header">
+              <span className="project-category">Full-stack AI Application</span>
+              <h3>Cenoskop</h3>
+            </div>
+            <h4 className="project-description">
+              An application that compares a fiscal receipt with the official prices
+              published by supermarkets, using an LLM and vector search.
+            </h4>
+            <div className="project-tech-stack">
+              <span>Spring Boot</span>
+              <span>Spring AI (LLM)</span>
+              <span>PostgreSQL + pgvector</span>
+              <span>React + TypeScript</span>
+              <span>Testcontainers</span>
+              <span>Docker</span>
+              <span>GitHub Actions</span>
+              <span>Azure</span>
+            </div>
+            <div className="project-links">
+              <a
+                href="https://github.com/ivosokoloski/cenoskop"
+                target="_blank"
+                rel="noreferrer"
+                className="github-link"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="link-icon"
+                >
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                View Source
+              </a>
+            </div>
+          </div>
+          <div className="project-accent-line"></div>
+        </div>
+
         {/* --- Sportiva Base --- */}
         <div className="project-card">
           <div className="project-content">
@@ -50,30 +144,27 @@ export function Projects() {
           <div className="project-accent-line"></div>
         </div>
 
-        {/* --- Bookshop Application --- */}
+        {/* --- Cars App --- */}
         <div className="project-card">
           <div className="project-content">
             <div className="project-header">
-              <span className="project-category">E-commerce Application</span>
-              <h3>Bookshop Application</h3>
+              <span className="project-category">Web Application</span>
+              <h3>Cars App</h3>
             </div>
             <h4 className="project-description">
-              A professional bookstore management system featuring secure
-              Token-based authentication and full CRUD operations. Integrated
-              with Spring Boot REST API and a type-safe TypeScript React
-              frontend.
+              Cars App is a Spring Boot mini application intended for practicing
+              and strengthening the fundamental and beginner concepts of Spring
+              Boot, with a special focus on the MVC architecture.
             </h4>
             <div className="project-tech-stack">
-              <span>Java</span>
-              <span>Spring Boot</span>
-              <span>Spring Security</span>
-              <span>React</span>
-              <span>TypeScript</span>
+              <span>Spring Boot MVC</span>
+              <span>Thymeleaf</span>
+              <span>Spring Security (OTP login)</span>
               <span>PostgreSQL</span>
             </div>
             <div className="project-links">
               <a
-                href="https://github.com/ivosokoloski/books-eshop-frontend"
+                href="https://github.com/ivosokoloski/CarsApp"
                 target="_blank"
                 rel="noreferrer"
                 className="github-link"
@@ -96,30 +187,29 @@ export function Projects() {
           <div className="project-accent-line"></div>
         </div>
 
-        {/* --- Cars App --- */}
+        {/* --- Data Science Exercises --- */}
         <div className="project-card">
           <div className="project-content">
             <div className="project-header">
-              <span className="project-category">Web Application</span>
-              <h3>Cars App</h3>
+              <span className="project-category">Data Science / Machine Learning</span>
+              <h3>Data Science Exercises</h3>
             </div>
             <h4 className="project-description">
-              Cars App is a Spring Boot mini application intended for practicing
-              and strengthening the fundamental and beginner concepts of Spring
-              Boot, with a special focus on the MVC architecture.
+              A comprehensive collection of data analysis and machine learning tasks. 
+              Focused on exploratory data analysis (EDA), predictive modeling, 
+              and practical implementation of core algorithms using Python's data ecosystem.
             </h4>
             <div className="project-tech-stack">
-              <span>Java</span>
-              <span>Spring Boot</span>
-              <span>Spring MVC</span>
-              <span>Spring Security</span>
-              <span>Spring Data JPA</span>
-              <span>PostgreSQL</span>
-              <span>Thymeleaf</span>
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Scikit-learn</span>
+              <span>Matplotlib</span>
+              <span>Seaborn</span>
             </div>
             <div className="project-links">
               <a
-                href="https://github.com/ivosokoloski/CarsApp"
+                href="https://github.com/ivosokoloski/DataScienceExercises"
                 target="_blank"
                 rel="noreferrer"
                 className="github-link"
@@ -207,51 +297,6 @@ export function Projects() {
             <div className="project-links">
               <a
                 href="https://github.com/ivosokoloski/CocktailsApp"
-                target="_blank"
-                rel="noreferrer"
-                className="github-link"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="link-icon"
-                >
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-                </svg>
-                View Source
-              </a>
-            </div>
-          </div>
-          <div className="project-accent-line"></div>
-        </div>
-
-       {/* --- Data Science Exercises --- */}
-        <div className="project-card">
-          <div className="project-content">
-            <div className="project-header">
-              <span className="project-category">Data Science / Machine Learning</span>
-              <h3>Data Science Exercises</h3>
-            </div>
-            <h4 className="project-description">
-              A comprehensive collection of data analysis and machine learning tasks. 
-              Focused on exploratory data analysis (EDA), predictive modeling, 
-              and practical implementation of core algorithms using Python's data ecosystem.
-            </h4>
-            <div className="project-tech-stack">
-              <span>Python</span>
-              <span>Pandas</span>
-              <span>NumPy</span>
-              <span>Scikit-learn</span>
-              <span>Matplotlib</span>
-              <span>Seaborn</span>
-            </div>
-            <div className="project-links">
-              <a
-                href="https://github.com/ivosokoloski/DataScienceExercises"
                 target="_blank"
                 rel="noreferrer"
                 className="github-link"

@@ -43,7 +43,7 @@ export function Education() {
               <h4>Software Development</h4>
               <p>
                 Building scalable and performant web applications using React,
-                Springboot, .Net and modern back-end technologies.
+                Spring Boot, .Net and modern back-end technologies.
               </p>
             </div>
           </div>
@@ -69,10 +69,7 @@ export function Education() {
               <div className="focus-details">
                 <h4>Data Science & Machine Learning</h4>
                 <ul className="focus-list">
-                  <li>
-                    Developing advanced AI models and Deep Learning solutions
-                  </li>
-                  <li>Mastering Generative AI and RAG architectures</li>
+                  <li>Learning ML fundamentals with scikit-learn and PyTorch</li>
                   <li>Data-driven problem solving and predictive analytics</li>
                 </ul>
               </div>
@@ -90,22 +87,30 @@ export function Education() {
               <h3>Programming</h3>
             </div>
             <div className="skill-tags">
-              <span>C++</span> <span>Java</span> <span>C#</span>
-              <span>JavaScript</span> <span>TypeScript</span> <span>Bash</span>{" "}
+              <span>Java</span>
+              <span>TypeScript</span>
+              <span>JavaScript</span>
               <span>Python</span>
+              <span>C#</span>
+              <span>C++</span>
+              <span>SQL</span>
+              <span>Bash</span>
             </div>
           </div>
 
-          {/* Web Technologies */}
+          {/* Frontend */}
           <div className="skill-card">
             <div className="skill-header">
               <span className="skill-icon">🌐</span>
-              <h3>Web Technologies</h3>
+              <h3>Frontend</h3>
             </div>
             <div className="skill-tags">
-              <span>HTML</span> <span>CSS</span> <span>React</span>
-              <span>Vanilla JS</span> <span>Fetch API</span> <span>jQuery</span>
-              <span>anime.js</span> <span>WordPress</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
+              <span>Vite</span>
+              <span>HTML</span>
+              <span>CSS</span>
             </div>
           </div>
 
@@ -116,37 +121,73 @@ export function Education() {
               <h3>Backend & Frameworks</h3>
             </div>
             <div className="skill-tags">
-              <span>Spring Boot</span> <span>Spring MVC</span>
-              <span>Spring Security</span> <span>Django</span>{" "}
-              <span>.NET MVC</span>
+              <span>Spring Boot</span>
+              <span>Spring Security (JWT)</span>
+              <span>Spring Data JPA / Hibernate</span>
+              <span>REST APIs</span>
+              <span>Flyway</span>
               <span>ASP.NET MVC</span>
+              <span>Django REST</span>
             </div>
           </div>
 
-          {/* Data Science & Machine Learning */}
+          {/* Databases */}
+          <div className="skill-card">
+            <div className="skill-header">
+              <span className="skill-icon">🗄️</span>
+              <h3>Databases</h3>
+            </div>
+            <div className="skill-tags">
+              <span>PostgreSQL</span>
+            </div>
+          </div>
+
+          {/* Testing */}
+          <div className="skill-card">
+            <div className="skill-header">
+              <span className="skill-icon">🧪</span>
+              <h3>Testing</h3>
+            </div>
+            <div className="skill-tags">
+              <span>JUnit 5</span>
+              <span>Mockito</span>
+              <span>Testcontainers</span>
+            </div>
+          </div>
+
+          {/* DevOps & Tools */}
+          <div className="skill-card">
+            <div className="skill-header">
+              <span className="skill-icon">🛠️</span>
+              <h3>DevOps & Tools</h3>
+            </div>
+            <div className="skill-tags">
+              <span>Git</span>
+              <span>Docker</span>
+              <span>Docker Compose</span>
+              <span>GitHub Actions</span>
+              <span>Jenkins</span>
+              <span>Kubernetes</span>
+              <span>AWS</span>
+              <span>Azure</span>
+            </div>
+          </div>
+
+          {/* Data Science & ML */}
           <div className="skill-card">
             <div className="skill-header">
               <span className="skill-icon">📊</span>
               <h3>Data Science & ML</h3>
             </div>
             <div className="skill-tags">
-              <span>PyTorch</span> <span>Scikit-learn</span> <span>Pandas</span>
-              <span>NumPy</span> <span>Matplotlib</span> <span>Seaborn</span>
-              <span>RAG</span> <span>Transformers</span> <span>CNN</span>{" "}
+              <span>PyTorch</span>
+              <span>scikit-learn</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Matplotlib</span>
+              <span>Seaborn</span>
+              <span>CNN</span>
               <span>LSTM</span>
-            </div>
-          </div>
-
-          {/* Databases & Tools */}
-          <div className="skill-card">
-            <div className="skill-header">
-              <span className="skill-icon">🛠️</span>
-              <h3>Databases & Tools</h3>
-            </div>
-            <div className="skill-tags">
-              <span>PostgreSQL</span> <span>SQL</span> <span>Docker</span>
-              <span>Git</span> <span>Visual Studio</span> <span>IntelliJ</span>
-              <span>Jupyter</span>
             </div>
           </div>
         </div>

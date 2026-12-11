@@ -27,51 +27,6 @@
     height: 150px;
 }
 
-@media (max-width: 768px) {
-    #main {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        justify-content: space-between;
-    }
-
-    .main-text {
-        text-align: center;
-        width: 90%;
-        height: 150px;
-    }
-
-    .main-photo {
-        display: flex;
-        justify-content: center;
-        width: 30%;
-    }
-
-    .main-img {
-        right: 0;
-    }
-
-    .cta-buttons {
-        margin-top: 20px;
-        flex-direction: row;
-        gap: 15px;
-    }
-
-    .btn-primary, .btn-secondary {
-        justify-content: center;
-    }
-
-    .main-links {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
-
-    .main-links svg {
-        margin-top: 30px;
-    }
-}
-
 .main-container {
     background-color: #191923ac;
 }
@@ -179,4 +134,46 @@
 
 .btn-icon {
     font-size: 1.1rem;
+}
+
+/* Мора да е на крај за да ги надјача основните стилови */
+@media (max-width: 768px) {
+    #main {
+        flex-direction: column;
+    }
+
+    .main-text {
+        width: 100%;
+        height: auto;
+        min-height: 150px;
+        margin-bottom: 20px;
+    }
+
+    .main-photo {
+        width: 100%;
+    }
+
+    .main-links {
+        flex-wrap: wrap;
+    }
+
+    .cta-buttons {
+        width: 100%;
+        margin-top: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .main-links svg {
+        margin-top: 30px;
+    }
+
+    .main-intro {
+        margin-top: 40px;
+    }
 }
